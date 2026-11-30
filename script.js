@@ -76,11 +76,11 @@ for (let i = 0; i < particleCount; i++) {
 // TYPING
 // ============================================
 const phrases = [
-    'React · Next.js · Django · REST APIs',
+    'React · Next.js · TypeScript · Django',
+    'FastAPI · Node.js · REST APIs',
     'Web Developer & IT Instructor',
     'Full-stack client projects end to end',
-    'Teaching programming at the college level',
-    'Cursor & Grok for faster delivery'
+    'Cursor AI · Claude · Copilot · Grok'
 ];
 let phraseIdx = 0;
 let charIdx = 0;
